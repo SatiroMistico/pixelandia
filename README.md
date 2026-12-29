@@ -1,6 +1,6 @@
 # Pixelandia
 
-![Personajes de Pixelandia: maga, caballero, princesa, dragón, ninja, cabra y skater](imagenes/personajes.webp)
+![Personajes de Pixelandia: mago, caballero, princesa, dragón, ninja, cabra y skater](imagenes/personajes.webp)
 
 Un pueblito de pixel art gótico que vive sobre la pantalla de tu Mac. Los personajes caminan por el borde inferior, trepan a las ventanas, conversan y reaccionan al cursor, y también ayudan a organizar el día.
 
